@@ -9,7 +9,7 @@
 
 
 <div align="center">
-  <h3> Computer Science Research|  AI Scientist | Full-Stack Enthusiast</h3>
+  <h3> Computer Science (AI & Data) | Building Intelligent Systems from Research to Real-World Applications</h3>
   <p><i>"Blending creativity with logic to solve real-world problems."</i></p>
 </div>
 
