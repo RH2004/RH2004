@@ -66,7 +66,7 @@
     
         </style>
         <div class="container">
-          <h3>Much of the essence of building a program is in fact the debugging of the specification.</h3>
+          <h3>One must assume that there will be lots of bugs, and plan an orderly procedure for snaking them out.</h3>
           <p>- Fred Brooks</p>
         </div>
       </div>
