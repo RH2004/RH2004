@@ -1,13 +1,11 @@
 <div align="center">
-  <img src="./assets/readme/header.svg" alt="Reda Heddad" width="100%" />
+  <img src="./assets/readme/header.svg" alt="Reda Heddad | Software Engineering and Applied AI" width="100%" />
   <p>
-    <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:redaheddad2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://arxiv.org/abs/2611.19549"><img src="https://img.shields.io/badge/arXiv-Research-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Research" /></a>
-    <a href="https://github.com/RH2004"><img src="https://img.shields.io/badge/GitHub-RH2004-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:redaheddad2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-4B5563?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://arxiv.org/abs/2611.19549"><img src="https://img.shields.io/badge/arXiv-Research-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" /></a>
+    <img src="./assets/readme/profile_views.svg" alt="Profile views" />
   </p>
-  <strong>Software Engineering · Applied AI · Data Systems</strong><br/>
-  <sub>I build practical software, work with data-intensive systems, and explore ways to make AI more reliable.</sub>
 </div>
 
 ## What I work on
