@@ -1,49 +1,29 @@
-
-      <svg
-        width="854"
-        height="200"
-        xmlns="http://www.w3.org/2000/svg"
-        xmlns:xlink="http://www.w3.org/1999/xlink"
-        style="z-index:1;position:relative"
-        viewBox="0 0 854 200"
-      >
-        <style>
-      .text {   font-size: 50px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 20px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
-      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
-    </style>
-        <defs>
-              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#ddd6f3"/><stop offset="100%" stop-color="#faaca8"/>
-              </linearGradient>
-            </defs>
-        
-      <g transform="translate(427, 100) scale(1, 1) translate(-427, -100)">
-        <path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-              attributeName="d"
-              dur="20s"
-              repeatCount="indefinite"
-              keyTimes="0;0.333;0.667;1"
-              calcmod="spline"
-              keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-              begin="0s"
-              values="M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z;M0 0L 0 145Q 213.5 160 427 140T 854 130L 854 0 Z;M0 0L 0 165Q 213.5 135 427 165T 854 130L 854 0 Z;M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z">
-          </animate>
-        </path>
-        <path d="" fill="url(#linear)" opacity="0.4" >
-          <animate
-            attributeName="d"
-            dur="20s"
-            repeatCount="indefinite"
-            keyTimes="0;0.333;0.667;1"
-            calcmod="spline"
-            keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-            begin="-10s"
-            values="M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z;M0 0L 0 150Q 213.5 120 427 120T 854 140L 854 0 Z;M0 0L 0 145Q 213.5 125 427 150T 854 165L 854 0 Z;M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z">
-          </animate>
-        </path>
-      </g>
-         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="35%" class="text" style="fill:#f7f5f5;" stroke="#none" stroke-width="1" >Hi 👋, I'm Reda HEDDAD</text>
-        
-      </svg>
-    
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Reda Heddad</title>
+  <desc id="desc">Software engineering, applied AI, and data systems</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111d2b"/>
+      <stop offset="1" stop-color="#0b1420"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d6be"/>
+      <stop offset="1" stop-color="#65a9ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#26394c" stroke-width="2"/>
+  <rect x="42" y="48" width="5" height="204" rx="2.5" fill="url(#accent)"/>
+  <text x="78" y="83" fill="#70d9c7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING  /  APPLIED AI</text>
+  <text x="74" y="160" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size=" sixty" font-size=" sixty" font-weight="700" letter-spacing="-1">Reda Heddad</text>
+  <text x="78" y="204" fill="#b7c7d8" font-family="Arial, Helvetica, sans-serif" font-size="23">Building useful software. Exploring reliable AI.</text>
+  <g transform="translate(900 150)" fill="none" stroke="#34536a" stroke-width="2">
+    <circle r="83"/><circle r="56"/><circle r="29"/>
+    <path d="M-112 0H112M0-112V112" opacity=".55"/>
+    <path d="M-59-59L59 59M-59 59L59-59" opacity=".35"/>
+  </g>
+  <g fill="#63d5c2">
+    <circle cx="900" cy="67" r="5"/><circle cx="983" cy="150" r="5"/><circle cx="900" cy="233" r="5"/>
+  </g>
+  <g fill="#77aef7"><circle cx="817" cy="150" r="5"/><circle cx="900" cy="121" r="5"/></g>
+  <text x="1088" y="266" fill="#60788e" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" letter-spacing="2">BUILD  ·  TEST  ·  IMPROVE</text>
+</svg>
