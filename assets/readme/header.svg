@@ -1,10 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-labelledby="title desc">
   <title id="title">Reda Heddad</title>
-  <desc id="desc">Software engineering and applied AI</desc>
-  <rect x="1" y="1" width="1198" height="118" rx="12" fill="#202a33" stroke="#48545d" stroke-width="2"/>
-  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-    <text x="600" y="29" fill="#b8c1c2" font-size="11" font-weight="700" letter-spacing="3.2">SOFTWARE ENGINEERING  ·  APPLIED AI</text>
-    <text x="600" y="76" fill="#f1f2ee" font-size="43" font-weight="700" letter-spacing="-1.1">Reda Heddad</text>
-    <text x="600" y="101" fill="#c4cbca" font-size="15" font-style="italic">Building useful software. Exploring reliable AI.</text>
+  <desc id="desc">Software Engineering and Applied AI</desc>
+  <defs>
+    <radialGradient id="night" cx="50%" cy="0%" r="110%">
+      <stop offset="0" stop-color="#20242a"/>
+      <stop offset="1" stop-color="#090b0e"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="58" rx="9"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="60" fill="url(#night)"/>
+    <g fill="#f4f6f8">
+      <circle cx="48" cy="13" r="1.1" opacity=".55"/><circle cx="126" cy="43" r=".8" opacity=".6"/>
+      <circle cx="211" cy="19" r="1" opacity=".45"/><circle cx="302" cy="47" r=".8" opacity=".6"/>
+      <circle cx="390" cy="10" r=".9" opacity=".45"/><circle cx="478" cy="43" r="1" opacity=".5"/>
+      <circle cx="563" cy="8" r=".8" opacity=".55"/><circle cx="651" cy="48" r="1" opacity=".45"/>
+      <circle cx="741" cy="13" r=".9" opacity=".6"/><circle cx="829" cy="45" r="1" opacity=".45"/>
+      <circle cx="916" cy="9" r=".8" opacity=".55"/><circle cx="1004" cy="46" r="1" opacity=".5"/>
+      <circle cx="1093" cy="15" r=".9" opacity=".6"/><circle cx="1152" cy="43" r=".8" opacity=".5"/>
+      <circle cx="168" cy="8" r=".6" opacity=".5"/><circle cx="352" cy="31" r=".6" opacity=".45"/>
+      <circle cx="852" cy="28" r=".6" opacity=".5"/><circle cx="1050" cy="7" r=".6" opacity=".45"/>
+    </g>
+    <g fill="#f4f6f8" opacity="0">
+      <circle cx="48" cy="13" r="1.1"><animate attributeName="opacity" values="0;.55" dur=".8s" fill="freeze"/></circle>
+      <circle cx="126" cy="43" r=".8"><animate attributeName="opacity" values="0;.6" dur="1s" fill="freeze"/></circle>
+      <circle cx="211" cy="19" r="1"><animate attributeName="opacity" values="0;.45" dur=".9s" fill="freeze"/></circle>
+      <circle cx="302" cy="47" r=".8"><animate attributeName="opacity" values="0;.6" dur="1.1s" fill="freeze"/></circle>
+      <circle cx="390" cy="10" r=".9"><animate attributeName="opacity" values="0;.45" dur=".85s" fill="freeze"/></circle>
+      <circle cx="478" cy="43" r="1"><animate attributeName="opacity" values="0;.5" dur="1.05s" fill="freeze"/></circle>
+      <circle cx="563" cy="8" r=".8"><animate attributeName="opacity" values="0;.55" dur=".9s" fill="freeze"/></circle>
+      <circle cx="651" cy="48" r="1"><animate attributeName="opacity" values="0;.45" dur="1.15s" fill="freeze"/></circle>
+      <circle cx="741" cy="13" r=".9"><animate attributeName="opacity" values="0;.6" dur=".95s" fill="freeze"/></circle>
+      <circle cx="829" cy="45" r="1"><animate attributeName="opacity" values="0;.45" dur="1.1s" fill="freeze"/></circle>
+      <circle cx="916" cy="9" r=".8"><animate attributeName="opacity" values="0;.55" dur=".9s" fill="freeze"/></circle>
+      <circle cx="1004" cy="46" r="1"><animate attributeName="opacity" values="0;.5" dur="1.05s" fill="freeze"/></circle>
+      <circle cx="1093" cy="15" r=".9"><animate attributeName="opacity" values="0;.6" dur=".9s" fill="freeze"/></circle>
+      <circle cx="1152" cy="43" r=".8"><animate attributeName="opacity" values="0;.5" dur="1.1s" fill="freeze"/></circle>
+    </g>
+    <text x="600" y="17" text-anchor="middle" fill="#c4cbd2" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" opacity="0">SOFTWARE ENGINEERING  ·  APPLIED AI
+      <animate attributeName="opacity" values="0;1" begin=".75s" dur=".55s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 4;0 0" begin=".75s" dur=".55s" fill="freeze"/>
+    </text>
+    <text x="600" y="40" text-anchor="middle" fill="#f5f6f7" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="-.5" opacity="0">
+      Reda Heddad
+      <animate attributeName="opacity" values="0;1" begin=".25s" dur=".55s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8;0 0" begin=".25s" dur=".55s" fill="freeze"/>
+    </text>
+    <rect x="600" y="48" width="0" height="1.5" rx=".75" fill="#aab5bd">
+      <animate attributeName="width" values="0;112" begin="1.25s" dur=".65s" fill="freeze"/>
+      <animate attributeName="x" values="600;544" begin="1.25s" dur=".65s" fill="freeze"/>
+    </rect>
   </g>
+  <rect x="1" y="1" width="1198" height="58" rx="9" fill="none" stroke="#353c44" stroke-width="1"/>
 </svg>
