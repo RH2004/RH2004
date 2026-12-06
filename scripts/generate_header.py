@@ -2,16 +2,16 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math
 from pathlib import Path
 
-W, H = 1200, 240
+W, H = 1200, 360
 FRAMES, DURATION = 48, 90
 OUT = Path("assets/readme/header.gif")
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-name_font = ImageFont.truetype(FONT_BOLD, 62)
-role_font = ImageFont.truetype(FONT, 21)
-eyebrow_font = ImageFont.truetype(FONT_BOLD, 12)
+name_font = ImageFont.truetype(FONT_BOLD, 78)
+role_font = ImageFont.truetype(FONT, 25)
+eyebrow_font = ImageFont.truetype(FONT_BOLD, 15)
 
 stars = [
     (55,34,1,.55),(115,178,1,.48),(190,76,1,.45),(268,205,1,.45),
@@ -59,20 +59,20 @@ for frame in range(FRAMES):
                 (.78+.22*math.sin(t*2+i*1.37)))
         d.ellipse((sx-rad,sy-rad,sx+rad,sy+rad), fill=(190,210,232,a))
 
-    d.line((72,120,250,120), fill=(88,135,183,70), width=1)
-    d.line((950,120,1128,120), fill=(88,135,183,70), width=1)
+    d.line((72,180,250,180), fill=(88,135,183,70), width=1)
+    d.line((950,180,1128,180), fill=(88,135,183,70), width=1)
 
     p = ease((t-.12)/.72)
     if p:
         layer = Image.new("RGBA",(W,H),(0,0,0,0))
-        centered(ImageDraw.Draw(layer), int(57+18*(1-p)), "Reda Heddad",
+        centered(ImageDraw.Draw(layer), int(112+18*(1-p)), "Reda Heddad",
                  name_font, (246,248,251,int(255*p)))
         base = Image.alpha_composite(base, layer)
 
     p = ease((t-.58)/.72)
     if p:
         layer = Image.new("RGBA",(W,H),(0,0,0,0))
-        centered(ImageDraw.Draw(layer), int(139+9*(1-p)),
+        centered(ImageDraw.Draw(layer), int(210+9*(1-p)),
                  "SOFTWARE ENGINEERING  ·  APPLIED AI  ·  DATA SYSTEMS",
                  role_font, (190,204,220,int(255*p)))
         base = Image.alpha_composite(base, layer)
@@ -88,8 +88,8 @@ for frame in range(FRAMES):
     p = ease((t-1.35)/.7)
     if p:
         d = ImageDraw.Draw(base)
-        half = int(90*p)
-        d.rounded_rectangle((W//2-half,190,W//2+half,192),
+        half = int(110*p)
+        d.rounded_rectangle((W//2-half,276,W//2+half,279),
                             radius=1, fill=(91,157,220,230))
 
     d = ImageDraw.Draw(base)
