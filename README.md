@@ -22,7 +22,7 @@ I'm a computer science graduate focused on building software that connects backe
 ## Projects
 
 > ### COMPAS
-> **Curriculum intelligence platform**
+> *Curriculum intelligence platform*
 >
 > An AI-supported platform for mapping academic programs and connecting courses, skills, and prerequisites.
 >
@@ -33,7 +33,7 @@ I'm a computer science graduate focused on building software that connects backe
 > <sub>**TECHNOLOGIES** · Python · FastAPI · GraphQL · React · Neo4j · NLP</sub>
 
 > ### Beyond Prompts
-> **Runtime contracts for coding agents**
+> *Runtime contracts for coding agents*
 >
 > Exploring how executable runtime checks can make AI coding agents more consistent in following software engineering requirements, beyond relying on prompts alone.
 >
