@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="./assets/readme/header.svg" width="100%" alt="Reda Heddad | Software Engineering and Applied AI" />
+<img src="https://raw.githubusercontent.com/RH2004/RH2004/main/assets/readme/header.svg" width="100%" alt="Reda Heddad | Software Engineering and Applied AI" />
+
+<h1>Software Engineering · Applied AI · Data Systems</h1>
 
 <p>
   <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:redaheddad2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-4B5563?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://arxiv.org/abs/2611.19549"><img src="https://img.shields.io/badge/Research-arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research" /></a>
-  <img src="./assets/readme/profile_views.svg" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=RH2004&style=for-the-badge&color=4B5563&label=PROFILE%20VIEWS" alt="Profile views" />
 </p>
-
 
 </div>
 
