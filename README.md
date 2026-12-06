@@ -10,9 +10,9 @@
   <strong>Software Engineering · Applied AI · Research</strong>
   <br />
   <sub>Building software systems and investigating reliable AI.</sub>
-  <br /><br />
-  <img src="./assets/readme/research-strip.svg" width="100%" alt="Reliable AI · Data Systems · Applied Machine Learning" />
 </div>
+
+**Focus:** AI agent reliability · Data systems · Applied machine learning
 
 ## Research
 
@@ -23,8 +23,6 @@
 
 **COMPAS** · Best Capstone Award, AUI School of Science & Engineering  
 AI-supported curriculum intelligence platform: 463 courses, 2,668 skills, and 88% skill coverage.
-
-
 
 ## Tech
 
@@ -41,17 +39,14 @@ AI-supported curriculum intelligence platform: 463 courses, 2,668 skills, and 88
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-## Education & recognition
+## Education
 
 **B.S. Computer Science**, Al Akhawayn University · Big Data Analysis · Summa Cum Laude  
-University of Helsinki · Computer Science Exchange, 2025  
-President's List · 5 semesters
+University of Helsinki · Computer Science Exchange, 2025
 
-## GitHub
+## GitHub activity
 
 <div align="center">
-  <img src="./assets/readme/trophy.svg" width="100%" alt="Selected recognition and awards" />
-  <br />
   <img src="./assets/readme/streak_stats.svg" width="70%" alt="GitHub contribution streak" />
 </div>
 
