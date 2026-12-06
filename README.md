@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RH2004/RH2004/main/assets/readme/header.svg" width="100%" alt="Reda Heddad | Software Engineering and Applied AI" />
+<img src="https://raw.githubusercontent.com/RH2004/RH2004/main/assets/readme/header.gif" width="100%" alt="Reda Heddad | Software Engineering and Applied AI" />
 
 <h1>Software Engineering · Applied AI · Data Systems</h1>
 
