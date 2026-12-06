@@ -19,7 +19,7 @@ Computer science graduate focused on **software engineering, applied AI, and dat
 
 ## Featured work
 
-<table cellpadding="16" cellspacing="0">
+<table cellpadding="24" cellspacing="0">
 <tr>
 <td width="50%" valign="top">
 
@@ -27,11 +27,13 @@ Computer science graduate focused on **software engineering, applied AI, and dat
 
 *Curriculum intelligence platform*
 
+<blockquote>
 An AI-supported platform for mapping academic programs and connecting courses, skills, and prerequisites.
 
 - Designed a Neo4j knowledge graph with **463 courses**, **2,668 skills**, **565 prerequisites**, and **3,248 teaching relationships**.
 - Built OCR and NLP pipelines for curriculum extraction and skill mapping, reaching **88% skill coverage**.
 - Developed AI modules for semantic course matching, GPA prediction, academic risk detection, and recommendations.
+</blockquote>
 
 <sub>**TECHNOLOGIES** · Python · FastAPI · GraphQL · React · Neo4j · NLP</sub>
 
@@ -42,7 +44,9 @@ An AI-supported platform for mapping academic programs and connecting courses, s
 
 *Runtime contracts for coding agents*
 
+<blockquote>
 Exploring how executable runtime checks can make AI coding agents more consistent in following software engineering requirements, beyond relying on prompts alone.
+</blockquote>
 
 [Read the paper](https://arxiv.org/abs/2611.19549)
 
@@ -55,7 +59,9 @@ Exploring how executable runtime checks can make AI coding agents more consisten
 
 *Quantum-assisted routing for Mixture-of-Experts models*
 
+<blockquote>
 A machine learning project investigating quantum-assisted routing in Mixture-of-Experts models.
+</blockquote>
 
 [Research paper](https://arxiv.org/abs/2512.22296) · [Code and experiments](https://github.com/RH2004/QMOE)
 
