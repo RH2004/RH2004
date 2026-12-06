@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="title">
+<title id="title">Research focus areas</title>
+<rect x="1" y="1" width="1198" height="110" rx="14" fill="#0B1B2D" stroke="#24445B"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <g transform="translate(38 0)">
+    <text x="0" y="36" fill="#7FAFC2" font-size="10" font-weight="700" letter-spacing="2">01 / RELIABILITY</text>
+    <text x="0" y="67" fill="#E7F0F4" font-size="20" font-weight="600">Reliable AI</text>
+    <text x="0" y="88" fill="#91AFC0" font-size="12">Agents · Runtime assurance</text>
+  </g>
+  <path d="M400 22V90" stroke="#31536A"/>
+  <g transform="translate(438 0)">
+    <text x="0" y="36" fill="#7FAFC2" font-size="10" font-weight="700" letter-spacing="2">02 / INFRASTRUCTURE</text>
+    <text x="0" y="67" fill="#E7F0F4" font-size="20" font-weight="600">Data Systems</text>
+    <text x="0" y="88" fill="#91AFC0" font-size="12">Knowledge graphs · NLP</text>
+  </g>
+  <path d="M800 22V90" stroke="#31536A"/>
+  <g transform="translate(838 0)">
+    <text x="0" y="36" fill="#7FAFC2" font-size="10" font-weight="700" letter-spacing="2">03 / METHODS</text>
+    <text x="0" y="67" fill="#E7F0F4" font-size="20" font-weight="600">Applied ML</text>
+    <text x="0" y="88" fill="#91AFC0" font-size="12">Model architectures · Evaluation</text>
+  </g>
+</g>
+</svg>
