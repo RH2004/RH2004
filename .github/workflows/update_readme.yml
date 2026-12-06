@@ -1,67 +1,70 @@
-name: Update README Dynamic Images (Enhanced)
+name: Refresh profile visuals
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Runs automatically every day at midnight
-  workflow_dispatch:    # Allows you to run it manually if you want
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  update-images:
+  refresh-visuals:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up directory
-        run: mkdir -p assets/readme
-
-      - name: Download and cache dynamic images with retry
+      - name: Refresh dynamic badges and cards
+        shell: bash
         run: |
-          download_with_retry() {
-            local url="$1"
-            local output_file="$2"
-            local max_retries=5
-            local delay=5
-            for i in $(seq 1 $max_retries); do
-              echo "Attempt $i/$max_retries: Downloading $output_file"
-              if curl -s -f -o "$output_file.tmp" "$url"; then
-                if [ -s "$output_file.tmp" ]; then
-                  mv "$output_file.tmp" "$output_file"
-                  echo "Success!"
+          set -euo pipefail
+          mkdir -p assets/readme
+
+          download_svg() {
+            local name="$1"
+            local url="$2"
+            local output="assets/readme/$name"
+            local tmp
+            tmp="$(mktemp)"
+
+            for attempt in 1 2 3; do
+              echo "Fetching $name (attempt $attempt/3)"
+              if curl --fail --silent --show-error --location \
+                --connect-timeout 15 --max-time 45 \
+                --retry 2 --retry-all-errors "$url" -o "$tmp"; then
+                if grep -qi "<svg" "$tmp" &&
+                   ! grep -Eqi "deployment_paused|something went wrong|maximum retries exceeded|internal server error" "$tmp"; then
+                  if ! cmp -s "$tmp" "$output"; then
+                    mv "$tmp" "$output"
+                    echo "Updated $output"
+                  else
+                    rm -f "$tmp"
+                    echo "$output is already current"
+                  fi
                   return 0
                 fi
               fi
-              echo "Failed, retrying in $delay seconds..."
-              sleep $delay
+              sleep 5
             done
-            echo "All retries failed. Keeping old version."
-            rm -f "$output_file.tmp"
+
+            rm -f "$tmp"
+            echo "::warning::Could not refresh $name; keeping the last valid version."
             return 0
           }
 
-          USERNAME="rh2004"
-          
-          # Header & Footer
-          download_with_retry "https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20👋,%20I'm%20Reda%20HEDDAD&fontSize=50&animation=fadeIn&fontAlignY=35" "assets/readme/header.svg"
-          download_with_retry "https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" "assets/readme/footer.svg"
-          
-          # Stats & Langs
-          download_with_retry "https://github-readme-stats-sigma-five.vercel.app/api?username=$USERNAME&show_icons=true&theme=radical&hide_border=true&count_private=true" "assets/readme/stats_card.svg"
-          download_with_retry "https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=$USERNAME&show_icons=true&theme=radical&hide_border=true&layout=compact" "assets/readme/top_langs.svg"
-          
-          # Streak & Trophies (Using working mirror for trophies )
-          download_with_retry "https://github-readme-streak-stats.herokuapp.com/?user=$USERNAME&theme=radical&hide_border=true" "assets/readme/streak_stats.svg"
-          download_with_retry "https://github-profile-trophy.screw-hand.vercel.vercel.app/?username=$USERNAME&theme=radical&no-bg=true&margin-w=15" "assets/readme/trophy.svg"
-          
-          # Quote & Views
-          download_with_retry "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" "assets/readme/quote.svg"
-          download_with_retry "https://komarev.com/ghpvc/?username=$USERNAME&label=Profile%20views&color=0e75b6&style=flat-square" "assets/readme/profile_views.svg"
+          download_svg "trophy.svg" \
+            "https://github-profile-trophy.vercel.app/?username=RH2004&theme=onedark&no-frame=true&no-bg=true&margin-w=8"
 
-      - name: Commit and push changes
+          download_svg "streak_stats.svg" \
+            "https://github-readme-streak-stats.herokuapp.com/?user=RH2004&theme=tokyonight&hide_border=true"
+
+          download_svg "profile_views.svg" \
+            "https://komarev.com/ghpvc/?username=RH2004&label=PROFILE%20VIEWS&color=0e75b6&style=flat"
+      
+      - name: Commit changed visuals
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: 'chore: Update and cache dynamic README images'
-          file_pattern: 'assets/readme/*.svg'
+          commit_message: "chore: refresh profile badges"
+          file_pattern: "assets/readme/trophy.svg assets/readme/streak_stats.svg assets/readme/profile_views.svg"
           branch: main
