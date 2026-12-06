@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Engineering">
+<rect width="1200" height="70" rx="10" fill="#0B1B2D"/>
+<path d="M0 68H1200" stroke="#5EA6C1" stroke-width="2"/>
+<text x="28" y="43" fill="#E6F0F4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3">ENGINEERING</text>
+<text x="1170" y="42" fill="#82B6C9" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">DESIGN  /  IMPLEMENTATION  /  DELIVERY</text>
+</svg>
