@@ -49,9 +49,10 @@ Capstone project · Al Akhawayn University · 2025–2026
 
 An academic intelligence system combining knowledge graphs, NLP, machine learning, and application services to support curriculum mapping and academic decision-making.
 - Architected a Neo4j knowledge graph with 463 courses, 2,668 skills, 565 prerequisite relationships, and 3,248 teaching relationships across four degree programs.
-- Built an OCR/NLP pipeline for automated skill extraction and curriculum tagging, reaching 88% skill coverage.
-- Developed seven AI modules, including semantic course similarity, GPA prediction, academic risk detection, and career-path recommendations.
-- Delivered a FastAPI/GraphQL backend and React frontend.
+- Built a five-stage OCR/NLP pipeline using PyMuPDF, pdfplumber, spaCy, KeyBERT, MMR, and TF-IDF for automated skill extraction and curriculum tagging, reaching 88% skill coverage.
+- Developed a LightGBM GPA predictor with feature engineering and SHA-256 anonymization for privacy-preserving transcript processing.
+- Engineered seven AI modules, including sentence-transformer-based semantic course similarity, career-path recommendations, and academic risk detection.
+- Delivered a FastAPI/GraphQL backend with 10+ resolvers and a React frontend; validated ingestion across four degree programs with 27 passing checks, two warnings, and no failures.
 - Received the Best Capstone Award across the School of Science and Engineering, graduating class of 2026.
 Enterprise Software Engineering — Devicom
 Full-Stack Software Engineer · July 2026–Present
@@ -62,6 +63,8 @@ Work includes Java/Spring Boot services, SQL data layers, Flyway migrations, Doc
 Additional Work
 - neoCedrus — Software Engineer (Part-Time): contributed to the development, deployment, and maintenance of production-oriented IT solutions for university stakeholders.
 - ID Communication / AFRETEC — MSME Intern: contributed to CRM, performance analytics, reporting, and end-to-end data pipelines.
+- SaiKet Systems — Full-Stack Development Intern: developed and deployed web application features, API integrations, and database improvements for the DevConnect platform.
+- CodSoft — Data Science Virtual Intern: worked on predictive modeling, financial forecasting, sentiment analysis, and a computer-vision accident-prediction project.
 - RIO — HPS Innovation Weekend: contributed to an AI-driven project management platform; 2nd place.
 Technical Toolkit
 <p>
@@ -78,11 +81,13 @@ Technical Toolkit
   <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
 </p><p>
   <strong>AI, Machine Learning & NLP</strong><br/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square" alt="LightGBM" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square" alt="XGBoost" />
 </p><p>
