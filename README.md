@@ -1,98 +1,115 @@
 <div align="center">
-  <img src="./assets/readme/header.svg" alt="Reda Heddad | Software Engineering and Applied AI" width="100%" />
-  <p>
-    <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:redaheddad2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-4B5563?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://arxiv.org/abs/2611.19549"><img src="https://img.shields.io/badge/arXiv-Research-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" /></a>
-    <img src="./assets/readme/profile_views.svg" alt="Profile views" />
-  </p>
+
+<img src="./assets/readme/header.svg" width="100%" alt="Reda Heddad | Software Engineering and Applied AI" />
+
+<p>
+  <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:redaheddad2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-4B5563?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://arxiv.org/abs/2611.19549"><img src="https://img.shields.io/badge/Research-arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research" /></a>
+  <img src="./assets/readme/profile_views.svg" alt="Profile views" />
+</p>
+
+**Software Engineering · Applied AI · Data Systems**
+
+*Building useful software, working with data, and exploring reliable AI.*
+
 </div>
 
-## What I work on
+---
 
-My work sits at the intersection of backend engineering, applied machine learning, and data systems. I enjoy taking ideas from architecture through implementation, connecting APIs, databases, and user-facing features, then testing how well the system performs in practice.
+## About
+
+I'm a computer science graduate focused on building software that connects backend services, data systems, and applied AI. I enjoy working across the stack, from designing APIs and data models to implementing features, integrating intelligent components, and evaluating how they perform.
 
 ## Projects
 
 ### COMPAS · Curriculum intelligence platform
-A system for mapping academic programs and connecting courses, skills, and prerequisites.
-- Built a Neo4j knowledge graph covering **463 courses**, **2,668 skills**, and **565 prerequisites**.
-- Developed OCR and NLP pipelines for curriculum extraction, reaching **88% skill coverage**.
-- Implemented AI features for semantic course matching, academic risk analysis, GPA prediction, and recommendations.
-- **Stack:** Python, FastAPI, GraphQL, React, Neo4j, NLP.
 
-### Beyond Prompts · Reliable AI coding agents
-An investigation into runtime contracts that help coding agents follow software engineering requirements beyond prompt instructions.
-- [Read the preprint](https://arxiv.org/abs/2611.19549).
+An AI-supported platform for mapping academic programs and connecting courses, skills, and prerequisites.
+
+- Designed a Neo4j knowledge graph with **463 courses**, **2,668 skills**, **565 prerequisites**, and **3,248 teaching relationships**.
+- Built OCR and NLP pipelines for curriculum extraction and skill mapping, reaching **88% skill coverage**.
+- Developed AI modules for semantic course matching, GPA prediction, academic risk detection, and recommendations.
+- **Technologies:** Python, FastAPI, GraphQL, React, Neo4j, NLP.
+
+### Beyond Prompts · Runtime contracts for coding agents
+
+Exploring how executable runtime checks can make AI coding agents more consistent in following software engineering requirements, beyond relying on prompts alone.
+
+[Read the paper](https://arxiv.org/abs/2611.19549)
 
 ### Hybrid Quantum-Classical Mixture of Experts
-A machine learning project exploring quantum-assisted routing in Mixture-of-Experts models.
-- First-author research. [Paper](https://arxiv.org/abs/2512.22296) · [Code](https://github.com/RH2004/QMOE).
 
-### RIO · AI project management
-An AI-driven project management concept developed during HPS Innovation Weekend.
+A machine learning project investigating quantum-assisted routing in Mixture-of-Experts models.
+
+[Research paper](https://arxiv.org/abs/2512.22296) · [Code and experiments](https://github.com/RH2004/QMOE)
 
 ## Technical toolkit
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
+<div align="center">
 
-**Backend & frontend**
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-</p>
+**LANGUAGES**
 
-**AI & data**
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+
+**FRAMEWORKS & DEVELOPMENT**
+
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+
+**AI, ML & DATA**
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+
+</div>
 
 <details>
-  <summary><strong>More tools and areas</strong></summary>
+<summary><strong>Additional technologies</strong></summary>
 
-  - **Backend:** Strawberry GraphQL, Express.js, Spring Boot
-  - **Data & NLP:** MongoDB, MySQL, SQL Server, Hive, spaCy, KeyBERT, sentence-transformers, OCR, RAG
-  - **ML:** TensorFlow/Keras, LightGBM, XGBoost, Hugging Face Transformers
-  - **Engineering:** Git, CI/CD, Docker, Flyway, MinIO, Google Cloud, Hadoop
+- **Backend:** Node.js, Express.js, Strawberry GraphQL
+- **Databases:** PostgreSQL, MySQL, SQL Server, MongoDB, Neo4j, Hive
+- **AI & NLP:** Hugging Face, spaCy, KeyBERT, sentence-transformers, LightGBM, XGBoost, RAG, OCR
+- **Tools & infrastructure:** Docker, Git, CI/CD, Flyway, MinIO, Google Cloud, Hadoop
+
 </details>
 
-## What I'd like to collaborate on
+## Collaboration interests
 
-- Building and evaluating reliable AI agents.
-- AI-assisted software development and engineering workflows.
-- Applied ML systems, model evaluation, and practical deployment.
-- Knowledge graphs, NLP, and data-intensive applications.
-- Open-source tools that solve concrete engineering problems.
+I'm interested in working with people building and investigating:
 
-I’m most interested in collaborations where people build, test, share results, and improve things together.
+- **Reliable AI agents:** runtime assurance, evaluation, and agent behaviour.
+- **AI for software engineering:** coding agents, developer tools, and automated workflows.
+- **Applied machine learning:** practical ML systems, model evaluation, and deployment.
+- **Data-intensive applications:** knowledge graphs, NLP, and intelligent data platforms.
+- **Open source:** useful tools, reproducible experiments, and engineering-led projects.
+
+I value clear goals, hands-on contributions, and sharing what works as well as what doesn't.
 
 ## Background
 
 **B.S. Computer Science** · Al Akhawayn University · Big Data Analysis · Summa Cum Laude  
-**Computer Science Exchange** · University of Helsinki, 2025
+**Computer Science Exchange** · University of Helsinki
+
+---
 
 <div align="center">
-  <img src="./assets/readme/streak_stats.svg" width="70%" alt="GitHub contribution streak" />
-  <br/><br/>
+
+<img src="./assets/readme/streak_stats.svg" width="70%" alt="GitHub contribution streak" />
+
+<p>
   <a href="https://github.com/RH2004">GitHub</a> ·
   <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/">LinkedIn</a> ·
   <a href="mailto:redaheddad2004@gmail.com">Email</a>
-  <br/><br/>
-  <img src="./assets/readme/footer.svg" width="100%" alt="" />
+</p>
+
+<img src="./assets/readme/footer.svg" width="100%" alt="" />
+
 </div>
