@@ -1,6 +1,9 @@
 name: Refresh profile visuals
 
 on:
+  push:
+    paths:
+      - ".github/workflows/update_readme.yml"
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
