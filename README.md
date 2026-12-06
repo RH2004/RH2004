@@ -2,13 +2,11 @@
 
 <img src="https://raw.githubusercontent.com/RH2004/RH2004/main/assets/readme/header.gif" width="100%" alt="Reda Heddad | Software Engineering and Applied AI" />
 
-<h1>Software Engineering · Applied AI · Data Systems</h1>
-
 <p>
-  <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:redaheddad2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-4B5563?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://arxiv.org/abs/2611.19549"><img src="https://img.shields.io/badge/Research-arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research" /></a>
-  <img src="https://komarev.com/ghpvc/?username=RH2004&style=for-the-badge&color=4B5563&label=PROFILE%20VIEWS" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/reda-heddad-7bb686258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:redaheddad2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-4B5563?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://arxiv.org/abs/2611.19549"><img src="https://img.shields.io/badge/Research-arXiv-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="Research" /></a>
+  <img src="https://komarev.com/ghpvc/?username=RH2004&style=flat&color=4B5563&label=PROFILE%20VIEWS" alt="Profile views" />
 </p>
 
 </div>
@@ -17,9 +15,13 @@
 
 ## About
 
-I'm a computer science graduate focused on building software that connects backend services, data systems, and applied AI. I enjoy working across the stack, from designing APIs and data models to implementing features, integrating intelligent components, and evaluating how they perform.
+Computer science graduate focused on **software engineering, applied AI, and data-intensive systems**. I work across the stack, connecting backend services, data platforms, and intelligent components, with an emphasis on building systems that are useful, measurable, and reliable. My interests sit at the intersection of practical engineering and applied research, from designing APIs and knowledge graphs to evaluating AI systems and exploring more dependable agent workflows.
 
-## Projects
+## Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### COMPAS
 
@@ -33,7 +35,9 @@ An AI-supported platform for mapping academic programs and connecting courses, s
 
 <sub>**TECHNOLOGIES** · Python · FastAPI · GraphQL · React · Neo4j · NLP</sub>
 
----
+
+</td>
+<td width="50%" valign="top">
 
 ### Beyond Prompts
 
@@ -43,7 +47,10 @@ Exploring how executable runtime checks can make AI coding agents more consisten
 
 [Read the paper](https://arxiv.org/abs/2611.19549)
 
----
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### Hybrid Quantum-Classical Mixture of Experts
 
@@ -53,32 +60,33 @@ A machine learning project investigating quantum-assisted routing in Mixture-of-
 
 [Research paper](https://arxiv.org/abs/2512.22296) · [Code and experiments](https://github.com/RH2004/QMOE)
 
-## Technical toolkit
+</td>
+</tr>
+</table>
 
-<div align="center">
+## Technical toolkit
 
 **LANGUAGES**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
 
 **FRAMEWORKS & DEVELOPMENT**
 
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white" alt="GraphQL" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
 
 **AI, ML & DATA**
 
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 
-</div>
 
 <details>
 <summary><strong>Additional technologies</strong></summary>
@@ -90,7 +98,7 @@ A machine learning project investigating quantum-assisted routing in Mixture-of-
 
 </details>
 
-## Collaboration interests
+## Collaboration
 
 I'm interested in working with people building and investigating:
 
@@ -102,7 +110,7 @@ I'm interested in working with people building and investigating:
 
 I value clear goals, hands-on contributions, and sharing what works as well as what doesn't.
 
-## Background
+## Education
 
 **B.S. Computer Science** · Al Akhawayn University · Big Data Analysis · Summa Cum Laude  
 **Computer Science Exchange** · University of Helsinki
