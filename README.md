@@ -24,8 +24,7 @@
 **COMPAS** · Best Capstone Award, AUI School of Science & Engineering  
 AI-supported curriculum intelligence platform: 463 courses, 2,668 skills, and 88% skill coverage.
 
-**Devicom** · Full-Stack Software Engineer  
-Enterprise applications with Java, Spring Boot, SQL, Docker, and React.
+
 
 ## Tech
 
