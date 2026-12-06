@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title desc">
   <title id="title">Reda Heddad</title>
-  <desc id="desc">Software engineering, applied AI, and data systems</desc>
-  <rect x="1" y="1" width="1198" height="218" rx="16" fill="#202a33" stroke="#48545d" stroke-width="2"/>
+  <desc id="desc">Software engineering and applied AI</desc>
+  <rect x="1" y="1" width="1198" height="118" rx="12" fill="#202a33" stroke="#48545d" stroke-width="2"/>
   <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-    <text x="600" y="57" fill="#b8c1c2" font-size="14" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING  ·  APPLIED AI</text>
-    <text x="600" y="122" fill="#f1f2ee" font-size="56" font-weight="700" letter-spacing="-1.4">Reda Heddad</text>
-    <rect x="535" y="145" width="130" height="2.5" rx="1.25" fill="#9aaba8"/>
-    <text x="600" y="183" fill="#c4cbca" font-size="20" font-style="italic">Building useful software. Exploring reliable AI.</text>
+    <text x="600" y="29" fill="#b8c1c2" font-size="11" font-weight="700" letter-spacing="3.2">SOFTWARE ENGINEERING  ·  APPLIED AI</text>
+    <text x="600" y="76" fill="#f1f2ee" font-size="43" font-weight="700" letter-spacing="-1.1">Reda Heddad</text>
+    <text x="600" y="101" fill="#c4cbca" font-size="15" font-style="italic">Building useful software. Exploring reliable AI.</text>
   </g>
 </svg>
