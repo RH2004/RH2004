@@ -1,0 +1,47 @@
+name: Build animated profile header
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/readme/header.svg"
+      - "scripts/generate_header.py"
+      - ".github/workflows/build-header.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animated-profile-header
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: python -m pip install --disable-pip-version-check pillow
+
+      - name: Render animated GIF
+        run: python scripts/generate_header.py
+
+      - name: Commit generated header
+        run: |
+          if [[ -n "$(git status --porcelain assets/readme/header.gif)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/readme/header.gif
+            git commit -m "Build animated profile header"
+            git push
+          else
+            echo "Header GIF is already up to date."
+          fi
