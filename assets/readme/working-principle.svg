@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-label="Working principle: formulate, build, evaluate, iterate">
+<rect x="1" y="1" width="1198" height="98" rx="14" fill="#F3F7FA" stroke="#D5E2E9"/>
+<text x="32" y="34" fill="#587184" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.5">WORKING PRINCIPLE</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" fill="#102B40">
+  <text x="32" y="70">FORMULATE</text><text x="315" y="70">BUILD</text><text x="555" y="70">EVALUATE</text><text x="850" y="70">ITERATE</text>
+</g>
+<g stroke="#6B9FB4" stroke-width="2" fill="none">
+  <path d="M210 63H278l-8 -6m8 6l-8 6"/>
+  <path d="M430 63H518l-8 -6m8 6l-8 6"/>
+  <path d="M700 63H812l-8 -6m8 6l-8 6"/>
+</g>
+</svg>
