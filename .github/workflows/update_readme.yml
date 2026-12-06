@@ -11,6 +11,9 @@ on:
 permissions:
   contents: write
 
+env:
+  PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+
 jobs:
   refresh-visuals:
     runs-on: ubuntu-latest
@@ -19,12 +22,12 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate GitHub trophy card locally
-        if: ${{ secrets.PROFILE_STATS_TOKEN != '' }}
+        if: ${{ env.PROFILE_STATS_TOKEN != '' }}
         uses: soulteary/github-profile-trophy-action@v1.3.0
         with:
           options: "username=RH2004&theme=onedark&column=6&no-bg=true&no-frame=true&margin-w=8"
           path: assets/readme/trophy.svg
-          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+          token: ${{ env.PROFILE_STATS_TOKEN }}
 
       - name: Refresh dynamic badges and cards
         shell: bash
