@@ -19,7 +19,7 @@ Computer science graduate focused on **software engineering, applied AI, and dat
 
 ## Featured work
 
-<table>
+<table cellpadding="16" cellspacing="0">
 <tr>
 <td width="50%" valign="top">
 
@@ -34,7 +34,6 @@ An AI-supported platform for mapping academic programs and connecting courses, s
 - Developed AI modules for semantic course matching, GPA prediction, academic risk detection, and recommendations.
 
 <sub>**TECHNOLOGIES** · Python · FastAPI · GraphQL · React · Neo4j · NLP</sub>
-
 
 </td>
 <td width="50%" valign="top">
@@ -66,6 +65,10 @@ A machine learning project investigating quantum-assisted routing in Mixture-of-
 
 ## Technical toolkit
 
+<table cellpadding="12" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
+
 **LANGUAGES**
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
@@ -80,23 +83,44 @@ A machine learning project investigating quantum-assisted routing in Mixture-of-
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white" alt="GraphQL" />
 <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express" />
+
+**TOOLS & INFRASTRUCTURE**
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black" alt="Hadoop" />
+
+</td>
+<td width="50%" valign="top">
 
 **AI, ML & DATA**
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white" alt="spaCy" />
+<img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat" alt="LightGBM" />
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat" alt="XGBoost" />
 
+**DATABASES & DATA PLATFORMS**
 
-<details>
-<summary><strong>Additional technologies</strong></summary>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat&logo=neo4j&logoColor=white" alt="Neo4j" />
+<img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=flat&logo=apachehive&logoColor=black" alt="Hive" />
 
-- **Backend:** Node.js, Express.js, Strawberry GraphQL
-- **Databases:** PostgreSQL, MySQL, SQL Server, MongoDB, Neo4j, Hive
-- **AI & NLP:** Hugging Face, spaCy, KeyBERT, sentence-transformers, LightGBM, XGBoost, RAG, OCR
-- **Tools & infrastructure:** Docker, Git, CI/CD, Flyway, MinIO, Google Cloud, Hadoop
+**SPECIALIZED**
 
-</details>
+KeyBERT · sentence-transformers · RAG · OCR · Strawberry GraphQL · SQL Server · Flyway · MinIO · CI/CD
+
+</td>
+</tr>
+</table>
 
 ## Collaboration
 
