@@ -2,16 +2,26 @@
   <title id="title">Reda Heddad</title>
   <desc id="desc">Software engineering, applied AI, and data systems</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111d2b"/><stop offset="1" stop-color="#0b1420"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55d6be"/><stop offset="1" stop-color="#65a9ff"/></linearGradient>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202b35">
+        <animate attributeName="stop-color" values="#202b35;#303331;#292b38;#202b35" dur="90s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#151e28">
+        <animate attributeName="stop-color" values="#151e28;#252a2a;#1c2030;#151e28" dur="90s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8caaa5"/>
+      <stop offset=".5" stop-color="#c0b6a2"/>
+      <stop offset="1" stop-color="#8caaa5"/>
+      <animate attributeName="x1" values="0;1;0" dur="90s" repeatCount="indefinite"/>
+    </linearGradient>
   </defs>
-  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#26394c" stroke-width="2"/>
-  <rect x="42" y="48" width="5" height="204" rx="2.5" fill="url(#accent)"/>
-  <text x="78" y="83" fill="#70d9c7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING  /  APPLIED AI</text>
-  <text x="74" y="160" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-1">Reda Heddad</text>
-  <text x="78" y="204" fill="#b7c7d8" font-family="Arial, Helvetica, sans-serif" font-size="23">Building useful software. Exploring reliable AI.</text>
-  <g transform="translate(900 150)" fill="none" stroke="#34536a" stroke-width="2"><circle r="83"/><circle r="56"/><circle r="29"/><path d="M-112 0H112M0-112V112" opacity=".55"/><path d="M-59-59L59 59M-59 59L59-59" opacity=".35"/></g>
-  <g fill="#63d5c2"><circle cx="900" cy="67" r="5"/><circle cx="983" cy="150" r="5"/><circle cx="900" cy="233" r="5"/></g>
-  <g fill="#77aef7"><circle cx="817" cy="150" r="5"/><circle cx="900" cy="121" r="5"/></g>
-  <text x="1088" y="266" fill="#60788e" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" letter-spacing="2">BUILD  ·  TEST  ·  IMPROVE</text>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#background)" stroke="#3b4852" stroke-width="2"/>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="91" fill="#b6c2c5" font-size="15" font-weight="700" letter-spacing="5">SOFTWARE ENGINEERING  ·  APPLIED AI</text>
+    <text x="600" y="166" fill="#f0f1ed" font-size="62" font-weight="700" letter-spacing="-1.5">Reda Heddad</text>
+    <rect x="510" y="191" width="180" height="3" rx="1.5" fill="url(#rule)"/>
+    <text x="600" y="231" fill="#c0c8ca" font-size="22">Building useful software. Exploring reliable AI.</text>
+  </g>
 </svg>
