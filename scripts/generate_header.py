@@ -1,89 +1,103 @@
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math
 from pathlib import Path
 
-W, H = 1200, 64
-FRAMES = 36
-DURATION = 100
+W, H = 1200, 240
+FRAMES, DURATION = 48, 90
 OUT = Path("assets/readme/header.gif")
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
-font_regular = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-font_bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-name_font = ImageFont.truetype(font_bold, 26)
-label_font = ImageFont.truetype(font_bold, 9)
+FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+name_font = ImageFont.truetype(FONT_BOLD, 62)
+role_font = ImageFont.truetype(FONT, 21)
+eyebrow_font = ImageFont.truetype(FONT_BOLD, 12)
 
 stars = [
-    (48,13,1.1,.55),(126,43,.8,.6),(211,19,1,.45),(302,47,.8,.6),
-    (390,10,.9,.45),(478,43,1,.5),(563,8,.8,.55),(651,48,1,.45),
-    (741,13,.9,.6),(829,45,1,.45),(916,9,.8,.55),(1004,46,1,.5),
-    (1093,15,.9,.6),(1152,43,.8,.5),(168,8,.6,.5),(352,31,.6,.45),
-    (852,28,.6,.5),(1050,7,.6,.45)
+    (55,34,1,.55),(115,178,1,.48),(190,76,1,.45),(268,205,1,.45),
+    (350,45,1,.55),(425,160,1,.4),(505,27,1,.5),(584,205,1,.45),
+    (680,53,1,.48),(755,190,1,.5),(835,34,1,.5),(925,174,1,.5),
+    (1015,55,1,.5),(1110,192,1,.45),(1160,80,1,.45),(220,145,1,.4),
+    (475,95,1,.4),(790,105,1,.4),(1045,130,1,.4),(70,112,1,.4)
 ]
+
+def ease(v):
+    v = max(0.0, min(1.0, v))
+    return 1 - (1-v)**3
+
+def centered(draw, y, text, font, fill, tracking=0):
+    widths = [draw.textlength(ch, font=font) for ch in text]
+    total = sum(widths) + tracking * max(0, len(text)-1)
+    x = (W-total)/2
+    for ch, width in zip(text, widths):
+        draw.text((int(x), y), ch, font=font, fill=fill)
+        x += width + tracking
 
 frames = []
 for frame in range(FRAMES):
     t = frame * DURATION / 1000
-    base = Image.new("RGB", (W, H))
-    px = base.load()
-    for y in range(H):
-        for x in range(W):
-            # Subtle charcoal night-sky gradient.
-            glow = max(0.0, 1.0 - math.sqrt(((x-W*.5)/(W*.85))**2 + (y/(H*1.8))**2))
-            k = glow * .12
-            px[x,y] = (int(9+23*k), int(11+25*k), int(14+28*k))
+    base = Image.new("RGBA", (W,H), (10,13,18,255))
 
-    mask = Image.new("L", (W,H), 0)
-    ImageDraw.Draw(mask).rounded_rectangle((1,1,W-2,H-2), radius=9, fill=255)
-    layer = Image.new("RGB", (W,H), (9,11,14))
-    layer.paste(base, (0,0), mask)
-    draw = ImageDraw.Draw(layer)
+    glow = Image.new("RGBA", (W,H), (0,0,0,0))
+    gd = ImageDraw.Draw(glow)
+    gd.ellipse((220,-190,980,390), fill=(23,62,104,48))
+    gd.ellipse((820,20,1400,420), fill=(18,45,76,28))
+    glow = glow.filter(ImageFilter.GaussianBlur(85))
+    base = Image.alpha_composite(base, glow)
 
-    # Stars fade in during the opening second, then gently twinkle.
-    for i,(sx,sy,r,peak) in enumerate(stars):
-        appear = min(1.0, max(0.0, (t - (i % 7)*.055) / .65))
-        twinkle = .82 + .18 * math.sin(t*2.2 + i*1.7)
-        alpha = int(255 * peak * appear * twinkle)
-        c = (alpha, alpha, alpha)
-        rr = max(1, int(r))
-        draw.ellipse((sx-rr,sy-rr,sx+rr,sy+rr), fill=c)
+    grid = Image.new("RGBA", (W,H), (0,0,0,0))
+    g = ImageDraw.Draw(grid)
+    for x in range(40,W,80):
+        g.line((x,0,x,H), fill=(150,170,195,8), width=1)
+    for y in range(24,H,48):
+        g.line((0,y,W,y), fill=(150,170,195,7), width=1)
+    base = Image.alpha_composite(base, grid)
+    d = ImageDraw.Draw(base)
 
-    # Name rises and fades in.
-    name_p = min(1.0, max(0.0, (t-.25)/.55))
-    if name_p > 0:
-        bbox = draw.textbbox((0,0), "Reda Heddad", font=name_font)
-        tw = bbox[2]-bbox[0]
-        th = bbox[3]-bbox[1]
-        y = int(31 + 8*(1-name_p))
-        overlay = Image.new("RGBA", (W,H), (0,0,0,0))
-        od = ImageDraw.Draw(overlay)
-        od.text(((W-tw)//2, y), "Reda Heddad", font=name_font,
-                fill=(245,246,247,int(255*name_p)))
-        layer = Image.alpha_composite(layer.convert("RGBA"), overlay).convert("RGB")
-        draw = ImageDraw.Draw(layer)
+    for i,(sx,sy,rad,peak) in enumerate(stars):
+        a = int(255 * peak * ease((t-(i%9)*.035)/.8) *
+                (.78+.22*math.sin(t*2+i*1.37)))
+        d.ellipse((sx-rad,sy-rad,sx+rad,sy+rad), fill=(190,210,232,a))
 
-    # Small descriptor appears above the name.
-    label_p = min(1.0, max(0.0, (t-.75)/.55))
-    if label_p > 0:
-        label = "SOFTWARE ENGINEERING  ·  APPLIED AI"
-        bbox = draw.textbbox((0,0), label, font=label_font)
-        tw = bbox[2]-bbox[0]
-        overlay = Image.new("RGBA", (W,H), (0,0,0,0))
-        ImageDraw.Draw(overlay).text(((W-tw)//2, int(8+4*(1-label_p))),
-            label, font=label_font, fill=(196,203,210,int(255*label_p)),
-            stroke_width=0)
-        layer = Image.alpha_composite(layer.convert("RGBA"), overlay).convert("RGB")
-        draw = ImageDraw.Draw(layer)
+    d.line((72,120,250,120), fill=(88,135,183,70), width=1)
+    d.line((950,120,1128,120), fill=(88,135,183,70), width=1)
 
-    # Underline draws from the center outwards.
-    line_p = min(1.0, max(0.0, (t-1.25)/.65))
-    if line_p > 0:
-        half = int(56*line_p)
-        draw.rounded_rectangle((W//2-half, 52, W//2+half, 54),
-                               radius=1, fill=(170,181,189))
+    p = ease((t-.12)/.72)
+    if p:
+        layer = Image.new("RGBA",(W,H),(0,0,0,0))
+        centered(ImageDraw.Draw(layer), int(57+18*(1-p)), "Reda Heddad",
+                 name_font, (246,248,251,int(255*p)))
+        base = Image.alpha_composite(base, layer)
 
-    draw.rounded_rectangle((1,1,W-2,H-2), radius=9, outline=(53,60,68), width=1)
-    frames.append(layer.convert("P", palette=Image.Palette.ADAPTIVE, colors=128))
+    p = ease((t-.58)/.72)
+    if p:
+        layer = Image.new("RGBA",(W,H),(0,0,0,0))
+        centered(ImageDraw.Draw(layer), int(139+9*(1-p)),
+                 "SOFTWARE ENGINEERING  ·  APPLIED AI  ·  DATA SYSTEMS",
+                 role_font, (190,204,220,int(255*p)))
+        base = Image.alpha_composite(base, layer)
+
+    p = ease((t-.95)/.65)
+    if p:
+        layer = Image.new("RGBA",(W,H),(0,0,0,0))
+        centered(ImageDraw.Draw(layer), 30,
+                 "ENGINEERING  /  RESEARCH  /  BUILDING IN PUBLIC",
+                 eyebrow_font, (117,166,211,int(255*p)), 1.2)
+        base = Image.alpha_composite(base, layer)
+
+    p = ease((t-1.35)/.7)
+    if p:
+        d = ImageDraw.Draw(base)
+        half = int(90*p)
+        d.rounded_rectangle((W//2-half,190,W//2+half,192),
+                            radius=1, fill=(91,157,220,230))
+
+    d = ImageDraw.Draw(base)
+    d.rounded_rectangle((1,1,W-2,H-2), radius=12,
+                        outline=(55,68,84,210), width=1)
+    d.line((42,H-18,W-42,H-18), fill=(85,102,123,35), width=1)
+    frames.append(base.convert("RGB").convert("P",
+                  palette=Image.Palette.ADAPTIVE, colors=128))
 
 frames[0].save(OUT, save_all=True, append_images=frames[1:],
                duration=DURATION, loop=0, optimize=True, disposal=2)
