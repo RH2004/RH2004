@@ -18,6 +18,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Generate GitHub trophy card locally
+        uses: soulteary/github-profile-trophy-action@v1.3.0
+        with:
+          options: "username=RH2004&theme=onedark&column=6&no-bg=true&no-frame=true&margin-w=8"
+          path: assets/readme/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Refresh dynamic badges and cards
         shell: bash
         run: |
@@ -55,9 +62,6 @@ jobs:
             echo "::warning::Could not refresh $name; keeping the last valid version."
             return 0
           }
-
-          download_svg "trophy.svg" \
-            "https://github-profile-trophy.vercel.app/?username=RH2004&theme=onedark&no-frame=true&no-bg=true&margin-w=8"
 
           download_svg "streak_stats.svg" \
             "https://streak-stats.demolab.com?user=RH2004&theme=tokyonight&hide_border=true"
