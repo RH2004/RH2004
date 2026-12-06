@@ -1,5 +1,43 @@
-The deployment is currently unavailable
-
-DEPLOYMENT_PAUSED
-
-sfo1::q9gq8-1768727481523-42605b550338
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="172" viewBox="0 0 1000 172" role="img" aria-labelledby="title desc">
+<title id="title">Selected recognition</title>
+<desc id="desc">Best Capstone Award, five President's List semesters, second place at HPS Innovation Weekend, and Infomineo Best Presentation Jury Award.</desc>
+<rect x="1" y="1" width="998" height="170" rx="10" fill="#111827" stroke="#374151"/>
+<text x="28" y="31" fill="#9CA3AF" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">SELECTED RECOGNITION</text>
+<g font-family="Arial, sans-serif">
+  <g transform="translate(28 49)">
+    <circle cx="29" cy="28" r="23" fill="#D6A84B"/>
+    <circle cx="29" cy="28" r="17" fill="none" stroke="#FFF1C2" stroke-width="1.5"/>
+    <path d="M19 49L16 78L29 69L42 78L39 49" fill="#9B7130"/>
+    <path d="M29 15L32.5 23L41 24L35 30L36.5 39L29 35L21.5 39L23 30L17 24L25.5 23Z" fill="#FFF1C2"/>
+    <text x="68" y="22" fill="#F9FAFB" font-size="15" font-weight="700">Best Capstone Award</text>
+    <text x="68" y="43" fill="#9CA3AF" font-size="12">AUI · School of Science &amp; Engineering · 2026</text>
+  </g>
+  <path d="M268 57V145" stroke="#374151"/>
+  <g transform="translate(286 49)">
+    <circle cx="29" cy="28" r="23" fill="#AEB8C4"/>
+    <circle cx="29" cy="28" r="17" fill="none" stroke="#F3F4F6" stroke-width="1.5"/>
+    <path d="M19 49L16 78L29 69L42 78L39 49" fill="#64748B"/>
+    <path d="M29 15L32.5 23L41 24L35 30L36.5 39L29 35L21.5 39L23 30L17 24L25.5 23Z" fill="#FFFFFF"/>
+    <text x="68" y="22" fill="#F9FAFB" font-size="15" font-weight="700">President's List</text>
+    <text x="68" y="43" fill="#9CA3AF" font-size="12">Five semesters</text>
+  </g>
+  <path d="M526 57V145" stroke="#374151"/>
+  <g transform="translate(544 49)">
+    <circle cx="29" cy="28" r="23" fill="#C58B58"/>
+    <circle cx="29" cy="28" r="17" fill="none" stroke="#FCE3C8" stroke-width="1.5"/>
+    <path d="M19 49L16 78L29 69L42 78L39 49" fill="#925B35"/>
+    <text x="29" y="34" fill="#FFF4E8" font-size="16" font-weight="700" text-anchor="middle">2</text>
+    <text x="68" y="22" fill="#F9FAFB" font-size="15" font-weight="700">HPS Innovation Weekend</text>
+    <text x="68" y="43" fill="#9CA3AF" font-size="12">2nd place · RIO</text>
+  </g>
+  <path d="M770 57V145" stroke="#374151"/>
+  <g transform="translate(788 49)">
+    <circle cx="29" cy="28" r="23" fill="#6F9E9A"/>
+    <circle cx="29" cy="28" r="17" fill="none" stroke="#DDF4EF" stroke-width="1.5"/>
+    <path d="M19 49L16 78L29 69L42 78L39 49" fill="#416F6B"/>
+    <path d="M20 28L26 34L39 20" fill="none" stroke="#F0FFFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="68" y="22" fill="#F9FAFB" font-size="15" font-weight="700">Infomineo</text>
+    <text x="68" y="43" fill="#9CA3AF" font-size="12">Jury Award · Best Presentation</text>
+  </g>
+</g>
+</svg>
