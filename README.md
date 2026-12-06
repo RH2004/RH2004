@@ -21,29 +21,37 @@ I'm a computer science graduate focused on building software that connects backe
 
 ## Projects
 
-> ### COMPAS
-> *Curriculum intelligence platform*
->
-> An AI-supported platform for mapping academic programs and connecting courses, skills, and prerequisites.
->
-> - Designed a Neo4j knowledge graph with **463 courses**, **2,668 skills**, **565 prerequisites**, and **3,248 teaching relationships**.
-> - Built OCR and NLP pipelines for curriculum extraction and skill mapping, reaching **88% skill coverage**.
-> - Developed AI modules for semantic course matching, GPA prediction, academic risk detection, and recommendations.
->
-> <sub>**TECHNOLOGIES** · Python · FastAPI · GraphQL · React · Neo4j · NLP</sub>
+### COMPAS
 
-> ### Beyond Prompts
-> *Runtime contracts for coding agents*
->
-> Exploring how executable runtime checks can make AI coding agents more consistent in following software engineering requirements, beyond relying on prompts alone.
->
-> [Read the paper](https://arxiv.org/abs/2611.19549)
+*Curriculum intelligence platform*
 
-> ### Hybrid Quantum-Classical Mixture of Experts
->
-> A machine learning project investigating quantum-assisted routing in Mixture-of-Experts models.
->
-> [Research paper](https://arxiv.org/abs/2512.22296) · [Code and experiments](https://github.com/RH2004/QMOE)
+An AI-supported platform for mapping academic programs and connecting courses, skills, and prerequisites.
+
+- Designed a Neo4j knowledge graph with **463 courses**, **2,668 skills**, **565 prerequisites**, and **3,248 teaching relationships**.
+- Built OCR and NLP pipelines for curriculum extraction and skill mapping, reaching **88% skill coverage**.
+- Developed AI modules for semantic course matching, GPA prediction, academic risk detection, and recommendations.
+
+<sub>**TECHNOLOGIES** · Python · FastAPI · GraphQL · React · Neo4j · NLP</sub>
+
+---
+
+### Beyond Prompts
+
+*Runtime contracts for coding agents*
+
+Exploring how executable runtime checks can make AI coding agents more consistent in following software engineering requirements, beyond relying on prompts alone.
+
+[Read the paper](https://arxiv.org/abs/2611.19549)
+
+---
+
+### Hybrid Quantum-Classical Mixture of Experts
+
+*Quantum-assisted routing for Mixture-of-Experts models*
+
+A machine learning project investigating quantum-assisted routing in Mixture-of-Experts models.
+
+[Research paper](https://arxiv.org/abs/2512.22296) · [Code and experiments](https://github.com/RH2004/QMOE)
 
 ## Technical toolkit
 
