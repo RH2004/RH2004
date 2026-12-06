@@ -51,7 +51,7 @@ President's List · 5 semesters
 ## GitHub
 
 <div align="center">
-  <img src="./assets/readme/trophy.svg" width="100%" alt="GitHub profile trophies" />
+  <img src="./assets/readme/trophy.svg" width="100%" alt="Selected recognition and awards" />
   <br />
   <img src="./assets/readme/streak_stats.svg" width="70%" alt="GitHub contribution streak" />
 </div>
