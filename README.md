@@ -19,7 +19,7 @@ Computer science graduate focused on **software engineering, applied AI, and dat
 
 ## Featured work
 
-<table cellpadding="24" cellspacing="0">
+<table cellpadding="24" cellspacing="8">
 <tr>
 <td width="50%" valign="top">
 
