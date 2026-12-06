@@ -9,9 +9,6 @@
   <img src="./assets/readme/profile_views.svg" alt="Profile views" />
 </p>
 
-**Software Engineering · Applied AI · Data Systems**
-
-*Building useful software, working with data, and exploring reliable AI.*
 
 </div>
 
