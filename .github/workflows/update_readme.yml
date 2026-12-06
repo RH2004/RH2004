@@ -31,11 +31,11 @@ jobs:
             local tmp
             tmp="$(mktemp)"
 
-            for attempt in 1 2 3; do
+            for attempt in 1 2; do
               echo "Fetching $name (attempt $attempt/3)"
               if curl --fail --silent --show-error --location \
-                --connect-timeout 15 --max-time 45 \
-                --retry 2 --retry-all-errors "$url" -o "$tmp"; then
+                --connect-timeout 8 --max-time 18 \
+                --retry 1 --retry-all-errors "$url" -o "$tmp"; then
                 if grep -qi "<svg" "$tmp" &&
                    ! grep -Eqi "deployment_paused|something went wrong|maximum retries exceeded|internal server error" "$tmp"; then
                   if ! cmp -s "$tmp" "$output"; then
@@ -48,7 +48,7 @@ jobs:
                   return 0
                 fi
               fi
-              sleep 5
+              sleep 3
             done
 
             rm -f "$tmp"
@@ -60,7 +60,7 @@ jobs:
             "https://github-profile-trophy.vercel.app/?username=RH2004&theme=onedark&no-frame=true&no-bg=true&margin-w=8"
 
           download_svg "streak_stats.svg" \
-            "https://github-readme-streak-stats.herokuapp.com/?user=RH2004&theme=tokyonight&hide_border=true"
+            "https://streak-stats.demolab.com?user=RH2004&theme=tokyonight&hide_border=true"
 
           download_svg "profile_views.svg" \
             "https://komarev.com/ghpvc/?username=RH2004&label=PROFILE%20VIEWS&color=0e75b6&style=flat"
